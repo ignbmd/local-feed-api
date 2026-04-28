@@ -1,0 +1,4 @@
+data/
+results/*.pprof
+results/*.txt
+*.test
